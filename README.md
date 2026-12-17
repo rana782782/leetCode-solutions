@@ -25,7 +25,7 @@
 - 📈 **Contest Rating:** 1716.27  ·  **Contests:** 9
 - 🎖️ **Badges:** Submission Badge, Annual Badge, Annual Badge, Annual Badge, Annual Badge
 
-_Last updated: 16 Dec 2026, 05:12 PM IST_
+_Last updated: 17 Dec 2026, 11:14 AM IST_
 <!--LEETCODE_STATS_END-->
 
 ---
