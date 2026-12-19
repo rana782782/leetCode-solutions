@@ -21,11 +21,11 @@
 **User:** `rana_782`
 
 - ✅ **Solved:** 1161 (Easy 423 · Med 651 · Hard 87)
-- 🏆 **Global Rank:** 22396
+- 🏆 **Global Rank:** 22417
 - 📈 **Contest Rating:** 1716.27  ·  **Contests:** 9
 - 🎖️ **Badges:** Submission Badge, Annual Badge, Annual Badge, Annual Badge, Annual Badge
 
-_Last updated: 18 Dec 2026, 10:42 AM IST_
+_Last updated: 19 Dec 2026, 10:31 AM IST_
 <!--LEETCODE_STATS_END-->
 
 ---
